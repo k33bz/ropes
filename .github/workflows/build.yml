@@ -1,6 +1,6 @@
 name: build
 
-# One pipeline per supported Minecraft line: main = newest (26.3), 26.x branches = backports.
+# One pipeline per supported Minecraft line: main = newest (26.4.1), 26.x branches = backports.
 on:
   push:
     branches: [main, '26.*']
