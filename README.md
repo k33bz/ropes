@@ -4,7 +4,7 @@ Craftable **ropes strung between fence posts at any angle** for Fabric dedicated
 Entirely **server-side** — vanilla clients connect with no mods and no resource pack. The rope
 you see is drawn by **vanilla's own leash renderer**, so there is nothing to install client-side.
 
-**For Minecraft 26.3** (branch `main`), **26.2** (branch `26.2`) and **26.1.x** (branch `26.1`) · Fabric Loader ≥ 0.19.5 · Java 25
+**For Minecraft 26.4.1** (branch `main`), **26.3** (branch `26.3`), **26.2** (branch `26.2`) and **26.1.x** (branch `26.1`) · Fabric Loader ≥ 0.19.5 (26.4.1: ≥ 0.20.1) · Java 25
 
 | Branch | Minecraft | Status |
 |---|---|---|
