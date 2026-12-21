@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- **Minecraft 26.4.1.** `main` now targets 26.4.1 (loader 0.20.1, fabric-api 0.170.0+26.4.1, Loom 1.20, Gradle 9.9.4); 26.3 moved to its own `26.3` branch. 26.4 replaced the command API: a raw Brigadier argument type now fails when the command tree is built ("Invalid argument type"), so on this line the commands use Minecraft's wrappers (`IntegerArgument` and `CommandPermissionLevels`). No behaviour change. Server test: 30/30 on 26.4.1.
+
 ## 0.3.1
 
 Security and reliability review, the Minecraft 26.3 port, and CI with a real-server test. Ships

@@ -53,12 +53,12 @@ public final class RopeCommands {
                                 .then(Commands.argument("near", BlockPosArgument.blockPos())
                                         .executes(RopeCommands::cut)))
                         .then(Commands.literal("give")
-                                .requires(Commands.<CommandSourceStack>hasPermission(Commands.LEVEL_GAMEMASTERS))
+                                .requires(Commands.<CommandSourceStack>hasPermission(net.minecraft.commands.CommandPermissionLevels.LEVEL_GAMEMASTERS))
                                 .executes(ctx -> give(ctx, 1))
                                 .then(Commands.argument("count",
-                                        com.mojang.brigadier.arguments.IntegerArgumentType.integer(1, 64))
+                                        net.minecraft.commands.arguments.IntegerArgument.integer(1, 64))
                                         .executes(ctx -> give(ctx,
-                                                com.mojang.brigadier.arguments.IntegerArgumentType
+                                                net.minecraft.commands.arguments.IntegerArgument
                                                         .getInteger(ctx, "count")))))
                         .then(Commands.literal("list")
                                 .executes(RopeCommands::list))));
@@ -75,7 +75,7 @@ public final class RopeCommands {
         ServerPlayer player = src.getEntity() instanceof ServerPlayer p ? p : null;
         // Survival players play by the right-click rules: both posts in reach, one Rope paid
         boolean exempt = player == null || player.isCreative()
-                || Commands.<CommandSourceStack>hasPermission(Commands.LEVEL_GAMEMASTERS).test(src);
+                || Commands.<CommandSourceStack>hasPermission(net.minecraft.commands.CommandPermissionLevels.LEVEL_GAMEMASTERS).test(src);
         if (!exempt) {
             double reach = Ropes.CONFIG.tieReachBlocks;
             Vec3 eye = player.getEyePosition();
